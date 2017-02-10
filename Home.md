@@ -25,3 +25,6 @@ Additional Workflows for 0.2.0
 * Authenticate should require a permission for a user to use an authentication profile
 * Authentication Profile Providers: Credential (existing), Facebook, Paypal
 * Api to manage specific User Permissions.
+
+### Version 0.3.0
+Create concepts for User Metadata
