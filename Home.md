@@ -10,7 +10,8 @@ A flexible system for managing user sessions and user data
 Create the concept of an AuthenticationProfile that can hold Metadata for various AuthenticationOptions
 
 Additional Workflows for 0.2.0
-* Create Authentication Profile
+* <strike>Create Authentication Profile</strike>
+  * Merged into UserProfile
 * Authenticate should require a permission for a user to use an authentication profile
 * Authentication Profile Providers: Credential (existing), Facebook, Paypal
 * Api to manage specific User Permissions.
