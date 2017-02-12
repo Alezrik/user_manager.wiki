@@ -4,9 +4,9 @@ A flexible system for managing user sessions and user data
 
 ## Current Roadmap
 
-### Current Version: 0.1.0
+### Current Release Version: 0.1.0
 
-### Version 0.2.0
+### Version 0.2.0 - Development
 Create the concept of an AuthenticationProfile that can hold Metadata for various AuthenticationOptions
 
 Additional Workflows for 0.2.0
