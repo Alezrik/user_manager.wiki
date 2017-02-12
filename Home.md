@@ -4,7 +4,16 @@ A flexible system for managing user sessions and user data
 
 ## Current Roadmap
 
-### Current Version: pre 0.1.0
+### Current Version: 0.1.0
+
+### Version 0.2.0
+Create the concept of an AuthenticationProfile that can hold Metadata for various AuthenticationOptions
+
+Additional Workflows for 0.2.0
+* Create Authentication Profile
+* Authenticate should require a permission for a user to use an authentication profile
+* Authentication Profile Providers: Credential (existing), Facebook, Paypal
+* Api to manage specific User Permissions.
 
 ### Version 0.1.0
 Create a basic user entity system with a user profile and a list of permissions
@@ -17,14 +26,6 @@ Workflows for 0.1.0
 
 ## Future Roadmap
 
-### Version 0.2.0
-Create the concept of an AuthenticationProfile that can hold Metadata for various AuthenticationOptions
-
-Additional Workflows for 0.2.0
-* Create Authentication Profile
-* Authenticate should require a permission for a user to use an authentication profile
-* Authentication Profile Providers: Credential (existing), Facebook, Paypal
-* Api to manage specific User Permissions.
 
 ### Version 0.3.0
 Create concepts for User Metadata
