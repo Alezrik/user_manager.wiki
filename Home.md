@@ -40,4 +40,5 @@ Workflows for 0.1.0
 
 
 ### Version 0.4.0
-Create concepts for User Metadata
+* Create concepts for User Metadata
+* Integrate Registry elixir module
